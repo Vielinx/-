@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>哥特日记 - 每日铭刻</title>
+    <meta name="description" content="暗黑哥特风格的个人每日自学打卡应用">
+    <meta name="theme-color" content="#1a0a2e">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- 欢迎页 -->
+    <div id="welcome-page" class="page active">
+        <div class="welcome-container">
+            <!-- 烟雾效果层 -->
+            <div class="smoke-layer">
+                <div class="smoke smoke-1"></div>
+                <div class="smoke smoke-2"></div>
+                <div class="smoke smoke-3"></div>
+            </div>
+            
+            <!-- 哥特装饰元素 -->
+            <div class="gothic-decorations">
+                <div class="decoration decoration-1">❦</div>
+                <div class="decoration decoration-2">✧</div>
+                <div class="decoration decoration-3">❧</div>
+                <div class="decoration decoration-4">✦</div>
+                <div class="decoration decoration-5">✦</div>
+                <div class="decoration decoration-6">❦</div>
+                
+                <!-- 卡通蝙蝠 -->
+                <div class="cartoon-bat bat-1">
+                    <svg viewBox="0 0 100 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M50 30 C40 20, 20 10, 5 15 C15 25, 25 30, 35 28 L50 30 L65 28 C75 30, 85 25, 95 15 C80 10, 60 20, 50 30 Z" 
+                              fill="currentColor" opacity="0.6"/>
+                        <circle cx="42" cy="28" r="2" fill="#1a0a2e"/>
+                        <circle cx="58" cy="28" r="2" fill="#1a0a2e"/>
+                    </svg>
+                </div>
+                <div class="cartoon-bat bat-2">
+                    <svg viewBox="0 0 100 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M50 30 C40 20, 20 10, 5 15 C15 25, 25 30, 35 28 L50 30 L65 28 C75 30, 85 25, 95 15 C80 10, 60 20, 50 30 Z" 
+                              fill="currentColor" opacity="0.5"/>
+                        <circle cx="42" cy="28" r="2" fill="#1a0a2e"/>
+                        <circle cx="58" cy="28" r="2" fill="#1a0a2e"/>
+                    </svg>
+                </div>
+                
+                <!-- 卡通骷髅 -->
+                <div class="cartoon-skull skull-1">
+                    <svg viewBox="0 0 60 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <ellipse cx="30" cy="30" rx="25" ry="28" fill="currentColor" opacity="0.5"/>
+                        <circle cx="20" cy="25" r="6" fill="#1a0a2e"/>
+                        <circle cx="40" cy="25" r="6" fill="#1a0a2e"/>
+                        <path d="M25 40 L30 45 L35 40" stroke="#1a0a2e" stroke-width="2" fill="none"/>
+                        <path d="M20 50 L40 50" stroke="#1a0a2e" stroke-width="2"/>
+                        <path d="M22 50 L22 58 M26 50 L26 58 M30 50 L30 58 M34 50 L34 58 M38 50 L38 58" 
+                              stroke="#1a0a2e" stroke-width="1.5"/>
+                    </svg>
+                </div>
+                
+                <!-- 卡通星星 -->
+                <div class="cartoon-star star-1">✦</div>
+                <div class="cartoon-star star-2">✧</div>
+                <div class="cartoon-star star-3">★</div>
+                
+                <!-- 卡通月亮 -->
+                <div class="cartoon-moon">
+                    <svg viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="30" cy="30" r="25" fill="currentColor" opacity="0.4"/>
+                        <circle cx="40" cy="25" r="20" fill="#1a0a2e"/>
+                    </svg>
+                </div>
+                
+                <!-- 卡通蜘蛛网 -->
+                <div class="cartoon-web web-1">
+                    <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M50 0 L50 100 M0 50 L100 50 M15 15 L85 85 M85 15 L15 85" 
+                              stroke="currentColor" stroke-width="1" opacity="0.3"/>
+                        <circle cx="50" cy="50" r="10" stroke="currentColor" stroke-width="1" fill="none" opacity="0.3"/>
+                        <circle cx="50" cy="50" r="25" stroke="currentColor" stroke-width="1" fill="none" opacity="0.3"/>
+                        <circle cx="50" cy="50" r="40" stroke="currentColor" stroke-width="1" fill="none" opacity="0.3"/>
+                    </svg>
+                </div>
+                
+                <!-- 卡通狸花猫 -->
+                <div class="gothic-girl">
+                    <svg viewBox="0 0 250 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <!-- 背景光晕 -->
+                        <defs>
+                            <radialGradient id="catGlow" cx="50%" cy="50%" r="50%">
+                                <stop offset="0%" stop-color="#c9a8e8" stop-opacity="0.3"/>
+                                <stop offset="100%" stop-color="#c9a8e8" stop-opacity="0"/>
+                            </radialGradient>
+                        </defs>
+                        <ellipse cx="125" cy="150" rx="100" ry="90" fill="url(#catGlow)"/>
+                        
+                        <!-- 猫尾巴 - 狸花猫条纹 -->
+                        <path d="M200 180 Q240 150, 235 100 Q230 70, 220 60" 
+                              stroke="#8b8b8b" stroke-width="16" fill="none" stroke-linecap="round"/>
+                        <path d="M210 160 Q235 140, 232 105" stroke="#5a5a5a" stroke-width="5" fill="none"/>
+                        <path d="M220 140 Q233 120, 228 95" stroke="#5a5a5a" stroke-width="4" fill="none"/>
+                        
+                        <!-- 猫身体 - 狸花猫 -->
+                        <ellipse cx="125" cy="200" rx="55" ry="65" fill="#9a9a9a"/>
+                        <!-- 身体条纹 - 狸花猫特征 -->
+                        <path d="M85 175 Q125 180, 165 175" stroke="#5a5a5a" stroke-width="4" fill="none"/>
+                        <path d="M80 200 Q125 205, 170 200" stroke="#5a5a5a" stroke-width="4" fill="none"/>
+                        <path d="M85 225 Q125 230, 165 225" stroke="#5a5a5a" stroke-width="4" fill="none"/>
+                        <path d="M90 250 Q125 255, 160 250" stroke="#5a5a5a" stroke-width="3" fill="none"/>
+                        <!-- 白色腹部 -->
+                        <ellipse cx="125" cy="210" rx="30" ry="40" fill="#f5f5f5"/>
+                        
+                        <!-- 猫爪 -->
+                        <ellipse cx="85" cy="255" rx="20" ry="15" fill="#9a9a9a"/>
+                        <ellipse cx="165" cy="255" rx="20" ry="15" fill="#9a9a9a"/>
+                        <!-- 爪子肉垫 -->
+                        <ellipse cx="80" cy="258" rx="6" ry="5" fill="#ffb6c1"/>
+                        <ellipse cx="90" cy="258" rx="6" ry="5" fill="#ffb6c1"/>
+                        <ellipse cx="160" cy="258" rx="6" ry="5" fill="#ffb6c1"/>
+                        <ellipse cx="170" cy="258" rx="6" ry="5" fill="#ffb6c1"/>
+                        
+                        <!-- 猫头 - 狸花猫 -->
+                        <ellipse cx="125" cy="95" rx="60" ry="55" fill="#9a9a9a"/>
+                        <!-- 头部条纹 - 狸花猫特征 -->
+                        <path d="M90 70 Q125 75, 160 70" stroke="#5a5a5a" stroke-width="4" fill="none"/>
+                        <path d="M95 55 Q125 60, 155 55" stroke="#5a5a5a" stroke-width="3" fill="none"/>
+                        <!-- 额头M字纹 -->
+                        <path d="M110 65 L125 50 L140 65" stroke="#5a5a5a" stroke-width="3" fill="none"/>
+                        
+                        <!-- 猫耳朵 -->
+                        <path d="M70 60 L85 20 L100 60 Z" fill="#9a9a9a"/>
+                        <path d="M150 60 L165 20 L180 60 Z" fill="#9a9a9a"/>
+                        <!-- 耳朵内部 -->
+                        <path d="M78 55 L85 28 L92 55 Z" fill="#ffb6c1"/>
+                        <path d="M158 55 L165 28 L172 55 Z" fill="#ffb6c1"/>
+                        <!-- 耳朵条纹 -->
+                        <path d="M82 50 L85 32" stroke="#5a5a5a" stroke-width="2"/>
+                        <path d="M162 50 L165 32" stroke="#5a5a5a" stroke-width="2"/>
+                        
+                        <!-- 猫眼睛 - 大眼睛 -->
+                        <ellipse cx="100" cy="90" rx="15" ry="18" fill="#ffffff"/>
+                        <ellipse cx="150" cy="90" rx="15" ry="18" fill="#ffffff"/>
+                        <!-- 瞳孔 -->
+                        <ellipse cx="102" cy="92" rx="8" ry="12" fill="#2d1b4e"/>
+                        <ellipse cx="152" cy="92" rx="8" ry="12" fill="#2d1b4e"/>
+                        <!-- 高光 -->
+                        <circle cx="105" cy="87" r="4" fill="#ffffff"/>
+                        <circle cx="155" cy="87" r="4" fill="#ffffff"/>
+                        <circle cx="99" cy="95" r="2" fill="#ffffff" opacity="0.6"/>
+                        <circle cx="149" cy="95" r="2" fill="#ffffff" opacity="0.6"/>
+                        
+                        <!-- 猫鼻子 -->
+                        <ellipse cx="125" cy="108" rx="6" ry="4" fill="#ffb6c1"/>
+                        
+                        <!-- 猫嘴巴 - 微笑 -->
+                        <path d="M115 115 Q125 125, 135 115" stroke="#2d1b4e" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+                        
+                        <!-- 胡须 -->
+                        <line x1="70" y1="105" x2="45" y2="100" stroke="#2d1b4e" stroke-width="2"/>
+                        <line x1="70" y1="110" x2="40" y2="110" stroke="#2d1b4e" stroke-width="2"/>
+                        <line x1="70" y1="115" x2="45" y2="120" stroke="#2d1b4e" stroke-width="2"/>
+                        <line x1="180" y1="105" x2="205" y2="100" stroke="#2d1b4e" stroke-width="2"/>
+                        <line x1="180" y1="110" x2="210" y2="110" stroke="#2d1b4e" stroke-width="2"/>
+                        <line x1="180" y1="115" x2="205" y2="120" stroke="#2d1b4e" stroke-width="2"/>
+                        
+                        <!-- 腮红 -->
+                        <ellipse cx="80" cy="105" rx="10" ry="6" fill="#ffb6c1" opacity="0.5"/>
+                        <ellipse cx="170" cy="105" rx="10" ry="6" fill="#ffb6c1" opacity="0.5"/>
+                        
+                        <!-- 领结 -->
+                        <ellipse cx="125" cy="145" rx="15" ry="8" fill="#9d7cd8"/>
+                        <circle cx="125" cy="145" r="5" fill="#6b4d8a"/>
+                        <path d="M110 145 Q100 140, 105 150" stroke="#9d7cd8" stroke-width="3" fill="none"/>
+                        <path d="M140 145 Q150 140, 145 150" stroke="#9d7cd8" stroke-width="3" fill="none"/>
+                    </svg>
+                </div>
+            </div>
+            
+            <!-- 欢迎英文标题 -->
+            <div class="welcome-title">
+                <div class="title-main">Welcome to the</div>
+                <div class="title-sub">Realm of Shadows</div>
+                <div class="title-divider">
+                    <span class="divider-line"></span>
+                    <span class="divider-icon">✦</span>
+                    <span class="divider-line"></span>
+                </div>
+            </div>
+            
+            <!-- 日期显示 -->
+            <div class="date-display" id="current-date"></div>
+            
+            <!-- 金句展示区 -->
+            <div class="quote-container">
+                <div class="quote-text" id="quote-text">正在加载...</div>
+                <div class="quote-author" id="quote-author"></div>
+            </div>
+            
+            <!-- 进入按钮 -->
+            <button class="gothic-button" id="enter-btn">
+                <span class="button-text">进入记录</span>
+                <span class="button-decoration"></span>
+            </button>
+        </div>
+    </div>
+
+    <!-- 主应用页 -->
+    <div id="main-app" class="page">
+        <!-- 哥特装饰背景 -->
+        <div class="page-decorations">
+            <div class="page-deco page-deco-1">❦</div>
+            <div class="page-deco page-deco-2">✧</div>
+            <div class="page-deco page-deco-3">❧</div>
+            <div class="page-deco page-deco-4">✦</div>
+            <div class="page-deco page-deco-5">❦</div>
+            
+            <!-- 卡通蝙蝠 -->
+            <div class="cartoon-bat bat-3">
+                <svg viewBox="0 0 100 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M50 30 C40 20, 20 10, 5 15 C15 25, 25 30, 35 28 L50 30 L65 28 C75 30, 85 25, 95 15 C80 10, 60 20, 50 30 Z" 
+                          fill="currentColor" opacity="0.5"/>
+                    <circle cx="42" cy="28" r="2" fill="#1a0a2e"/>
+                    <circle cx="58" cy="28" r="2" fill="#1a0a2e"/>
+                </svg>
+            </div>
+            
+            <!-- 卡通骷髅 -->
+            <div class="cartoon-skull skull-2">
+                <svg viewBox="0 0 60 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <ellipse cx="30" cy="30" rx="25" ry="28" fill="currentColor" opacity="0.4"/>
+                    <circle cx="20" cy="25" r="6" fill="#1a0a2e"/>
+                    <circle cx="40" cy="25" r="6" fill="#1a0a2e"/>
+                    <path d="M25 40 L30 45 L35 40" stroke="#1a0a2e" stroke-width="2" fill="none"/>
+                    <path d="M20 50 L40 50" stroke="#1a0a2e" stroke-width="2"/>
+                    <path d="M22 50 L22 58 M26 50 L26 58 M30 50 L30 58 M34 50 L34 58 M38 50 L38 58" 
+                          stroke="#1a0a2e" stroke-width="1.5"/>
+                </svg>
+            </div>
+            
+            <!-- 卡通蜡烛 -->
+            <div class="cartoon-candle candle-1">
+                <svg viewBox="0 0 40 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="10" y="40" width="20" height="55" rx="2" fill="currentColor" opacity="0.5"/>
+                    <ellipse cx="20" cy="40" rx="10" ry="3" fill="currentColor" opacity="0.6"/>
+                    <path d="M20 35 Q15 25, 20 15 Q25 25, 20 35" fill="#f4d03f" opacity="0.8"/>
+                    <ellipse cx="20" cy="15" rx="3" ry="5" fill="#f4d03f" opacity="0.9"/>
+                </svg>
+            </div>
+            
+            <!-- 卡通乌鸦 -->
+            <div class="cartoon-raven raven-1">
+                <svg viewBox="0 0 80 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <ellipse cx="40" cy="35" rx="20" ry="15" fill="currentColor" opacity="0.5"/>
+                    <circle cx="55" cy="30" r="8" fill="currentColor" opacity="0.5"/>
+                    <path d="M63 30 L70 28 L63 32" fill="currentColor" opacity="0.5"/>
+                    <circle cx="58" cy="28" r="2" fill="#1a0a2e"/>
+                    <path d="M25 30 Q15 20, 5 25 Q15 30, 25 30" fill="currentColor" opacity="0.5"/>
+                    <path d="M35 45 L30 55 M40 45 L40 55 M45 45 L50 55" stroke="currentColor" stroke-width="2" opacity="0.5"/>
+                </svg>
+            </div>
+            
+            <!-- 卡通墓碑 -->
+            <div class="cartoon-tombstone tombstone-1">
+                <svg viewBox="0 0 60 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M10 80 L10 30 Q10 10, 30 10 Q50 10, 50 30 L50 80 Z" fill="currentColor" opacity="0.4"/>
+                    <text x="30" y="45" text-anchor="middle" fill="#1a0a2e" font-size="12" opacity="0.6">R.I.P</text>
+                </svg>
+            </div>
+            
+            <!-- 卡通蜘蛛网 -->
+            <div class="cartoon-web web-2">
+                <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M50 0 L50 100 M0 50 L100 50 M15 15 L85 85 M85 15 L15 85" 
+                          stroke="currentColor" stroke-width="1" opacity="0.25"/>
+                    <circle cx="50" cy="50" r="15" stroke="currentColor" stroke-width="1" fill="none" opacity="0.25"/>
+                    <circle cx="50" cy="50" r="30" stroke="currentColor" stroke-width="1" fill="none" opacity="0.25"/>
+                </svg>
+            </div>
+        </div>
+
+        <!-- 打卡页 -->
+        <div id="checkin-page" class="content-page active">
+            <div class="page-header">
+                <h2 class="gothic-title">铭刻此刻</h2>
+            </div>
+            
+            <div class="checkin-form">
+                <!-- 日期选择器 -->
+                <div class="form-group">
+                    <label class="gothic-label">日期</label>
+                    <input type="date" id="checkin-date" class="gothic-input">
+                </div>
+                
+                <!-- 图片上传区 -->
+                <div class="form-group">
+                    <label class="gothic-label">今日影像</label>
+                    <div class="image-upload-area" id="image-upload-area">
+                        <input type="file" id="image-input" accept="image/*" capture="environment" hidden>
+                        <div class="upload-placeholder" id="upload-placeholder">
+                            <div class="upload-icon">✦</div>
+                            <div class="upload-text">点击拍照或选择图片</div>
+                        </div>
+                        <img id="image-preview" class="image-preview hidden" alt="预览图片">
+                        <button class="remove-image hidden" id="remove-image">✕</button>
+                    </div>
+                </div>
+                
+                <!-- 感悟输入框 -->
+                <div class="form-group">
+                    <label class="gothic-label">今日之思</label>
+                    <textarea id="note-input" class="gothic-textarea" placeholder="今日之思..." rows="6"></textarea>
+                </div>
+                
+                <!-- 提交按钮 -->
+                <button class="gothic-button submit-btn" id="submit-btn">
+                    <span class="button-text">铭刻此刻</span>
+                    <span class="button-decoration"></span>
+                </button>
+            </div>
+        </div>
+
+        <!-- 历史记录页 -->
+        <div id="history-page" class="content-page">
+            <div class="page-header">
+                <h2 class="gothic-title">回廊</h2>
+            </div>
+            
+            <!-- 累计学习天数标志 -->
+            <div class="study-days-badge">
+                <div class="study-days-content">
+                    <span class="study-days-icon">⭐</span>
+                    <span class="study-days-text">已坚持学习</span>
+                    <span class="study-days-number" id="study-days-count">0</span>
+                    <span class="study-days-unit">天</span>
+                    <span class="study-days-icon">⭐</span>
+                </div>
+            </div>
+            
+            <!-- 每日标语 -->
+            <div class="daily-quote">
+                <div class="quote-mark quote-mark-left">"</div>
+                <div class="quote-text" id="daily-quote-text">天地缓缓，人生漫漫。</div>
+                <div class="quote-mark quote-mark-right">"</div>
+            </div>
+            
+            <div class="history-container" id="history-container">
+                <!-- 动态加载历史记录 -->
+            </div>
+        </div>
+
+        <!-- 底部导航栏 -->
+        <nav class="bottom-nav">
+            <button class="nav-item" data-page="welcome-page" id="home-nav-btn">
+                <span class="nav-icon">
+                    <!-- 卡通苹果图标 -->
+                    <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" class="apple-icon">
+                        <!-- 苹果主体 -->
+                        <path d="M20 8 Q12 8, 10 15 Q8 22, 10 28 Q12 34, 20 34 Q28 34, 30 28 Q32 22, 30 15 Q28 8, 20 8" 
+                              fill="#ff6b6b"/>
+                        <!-- 苹果高光 -->
+                        <ellipse cx="15" cy="18" rx="4" ry="6" fill="#ff8787" opacity="0.6"/>
+                        <!-- 苹果叶子 -->
+                        <path d="M20 8 Q22 4, 26 6 Q24 8, 20 8" fill="#4ade80"/>
+                        <!-- 叶脉 -->
+                        <path d="M22 7 Q24 6, 25 6.5" stroke="#22c55e" stroke-width="0.8" fill="none"/>
+                        <!-- 苹果茎 -->
+                        <path d="M20 8 L20 5" stroke="#8b5a2b" stroke-width="1.5" stroke-linecap="round"/>
+                        <!-- 苹果凹陷 -->
+                        <path d="M18 10 Q20 12, 22 10" stroke="#e85555" stroke-width="1" fill="none"/>
+                    </svg>
+                </span>
+                <span class="nav-text">首页</span>
+            </button>
+            <button class="nav-item active" data-page="checkin-page">
+                <span class="nav-icon">
+                    <!-- 南瓜图标 -->
+                    <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" class="pumpkin-icon">
+                        <ellipse cx="20" cy="22" rx="15" ry="14" fill="#f4a460"/>
+                        <path d="M20 8 L20 12" stroke="#2d5016" stroke-width="3" stroke-linecap="round"/>
+                        <path d="M18 10 Q20 6, 22 10" stroke="#2d5016" stroke-width="2" fill="none"/>
+                        <path d="M12 20 L15 18 L15 22 Z" fill="#1a0a2e"/>
+                        <path d="M28 20 L25 18 L25 22 Z" fill="#1a0a2e"/>
+                        <path d="M17 28 Q20 30, 23 28" stroke="#1a0a2e" stroke-width="2" fill="none"/>
+                    </svg>
+                </span>
+                <span class="nav-text">铭刻</span>
+            </button>
+            <button class="nav-item" data-page="history-page">
+                <span class="nav-icon">
+                    <!-- 糖果图标 -->
+                    <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" class="candy-icon">
+                        <ellipse cx="20" cy="20" rx="12" ry="8" fill="#9d7cd8"/>
+                        <path d="M8 20 Q5 15, 8 10" stroke="#d4af37" stroke-width="3" stroke-linecap="round"/>
+                        <path d="M32 20 Q35 15, 32 10" stroke="#d4af37" stroke-width="3" stroke-linecap="round"/>
+                        <path d="M8 20 Q5 25, 8 30" stroke="#d4af37" stroke-width="3" stroke-linecap="round"/>
+                        <path d="M32 20 Q35 25, 32 30" stroke="#d4af37" stroke-width="3" stroke-linecap="round"/>
+                        <path d="M14 18 L18 22 M18 18 L14 22" stroke="#ffffff" stroke-width="1.5" opacity="0.6"/>
+                        <path d="M22 18 L26 22 M26 18 L22 22" stroke="#ffffff" stroke-width="1.5" opacity="0.6"/>
+                    </svg>
+                </span>
+                <span class="nav-text">回廊</span>
+            </button>
+        </nav>
+    </div>
+
+    <!-- 欢迎弹窗 -->
+    <div id="welcome-modal" class="welcome-modal hidden">
+        <div class="welcome-modal-backdrop"></div>
+        <div class="welcome-modal-content">
+            <div class="welcome-decoration-top">✿</div>
+            <div class="welcome-decoration-bottom">✿</div>
+            <div class="welcome-text">Hello!小林</div>
+            <div class="welcome-subtext">今天也有在好好学习吗？</div>
+            <div class="welcome-icons">
+                <span class="welcome-icon">📚</span>
+                <span class="welcome-icon">✨</span>
+                <span class="welcome-icon">💪</span>
+            </div>
+            <button class="welcome-button" id="welcome-close-btn">
+                <span>开始学习</span>
+                <span class="button-sparkle">✦</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- 夸夸弹窗 -->
+    <div id="praise-modal" class="modal hidden">
+        <div class="modal-backdrop"></div>
+        <div class="modal-content">
+            <div class="particle-container" id="particle-container"></div>
+            <div class="praise-text" id="praise-text"></div>
+            <button class="gothic-button" id="continue-btn">
+                <span class="button-text">继续前行</span>
+                <span class="button-decoration"></span>
+            </button>
+        </div>
+    </div>
+
+    <!-- 图片查看器 -->
+    <div id="image-viewer" class="image-viewer hidden">
+        <div class="viewer-backdrop" id="viewer-backdrop"></div>
+        <img id="viewer-image" class="viewer-image" alt="查看图片">
+        <button class="viewer-close" id="viewer-close">✕</button>
+    </div>
+
+    <!-- 加载提示 -->
+    <div id="loading-overlay" class="loading-overlay hidden">
+        <div class="loading-spinner"></div>
+        <div class="loading-text">铭刻中...</div>
+    </div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
